@@ -29,8 +29,10 @@ function checkForm(event) {
 }
 
 function HSEClick() {
+    alert("ура вы вошли с аккаунтом HSE!");
     console.log("HSE click");
 }
 function GoogleClick() {
+    alert("ура вы вошли с аккаунтом Google!");
     console.log("google click");
 }

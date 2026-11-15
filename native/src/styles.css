@@ -65,10 +65,13 @@ header {
   display: flex;
   width: 50%;
   min-width: 400px;
-  /* max-width: 600px; */
-  justify-content: space-between;
+  /* justify-content: space-between; */
   border-bottom: solid 1px gray;
-  align-items: center;
+  /* align-items: center; */
+  /* gap: 16px 24px; */
+  
+  justify-content: center;
+  flex-wrap: wrap;
 }
 
 .main{
@@ -236,6 +239,8 @@ select:hover {
 }
 
 /* Изменение контрастности */
+
+/* Весь текст станет черным, серый не так видно */
 body.contrast,
 .contrast .navheader,
 .contrast .footer-content,
@@ -260,7 +265,6 @@ body.contrast,
 
 .contrast input::placeholder {
   color: #000;
-  opacity: 1;
 }
 
 .contrast button {
@@ -274,11 +278,6 @@ body.contrast,
   text-decoration: underline;
 }
 
-/* Фокус можно убрать */
-.contrast :focus-visible {
-  outline: 3px solid #000;
-  outline-offset: 3px;
-}
 
 /* body .contrast,
 .contrast .card,
