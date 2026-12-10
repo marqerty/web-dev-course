@@ -21,7 +21,7 @@ footer {
   left: 0;
 
   line-height: 1.5;
-  /* gap: 12px; */
+ 
 
   display: flex;
   flex-direction: column;
@@ -125,28 +125,14 @@ select {
   padding-right: 12px;
 }
 
-.together select {
-  width: 100%;
-}
 .together {
   display: flex;
   gap: 10px;
 }
 
-.birthday .together {
-  margin-top: 10px;
-}
-
 .outline{
-  /* border: solid  1px #4800ff; */
   border: none;
   border-radius: 8px;
-}
-
-.cardheader{
-    padding: 0 px;
-    margin: 8px;
-    color: black
 }
 
 input:not([type="checkbox"]) {
@@ -171,11 +157,6 @@ button{
 
 #exitid {
   background-color: var(--color);
-}
-
-
-label a {
-  color: var(--color);
 }
 
 label {
@@ -265,8 +246,8 @@ select:hover {
 /* Весь текст станет черным, серый не так видно */
 body.contrast,
 .contrast .navheader,
-.contrast .footer-content,
-.contrast .cardheader {
+.contrast .footer-content {
+/* .contrast .cardheader { */ 
   color: #000;
 }
 
@@ -301,59 +282,7 @@ body.contrast,
   text-decoration: underline;
 }
 
-
-/* body .contrast,
-.contrast .card,
-.contrast footer {
-  background-color: black;
-  color: black;
-}
-.contrast .navheader,
-.contrast .card,
-.contrast .cardheader {
-  color: white;
-}
-.contrast a{
-  color: yellow;
-  text-decoration: underline;
-}
-
-.contrast input:not([type="checkbox"]),
-.contrast select {
-  background: black;
-  color: white;
-  border: 2px solid white;
-}
-
-.contrast input::placeholder {
-  color: white;
-  opacity: 1;
-}
-.contrast button {
-  background-color: yellow;
-  color: black;
-}
-
-.contrast :focus-visible {
-  outline: 2px solid yellow;
-  outline-offset: 2px;
-} */
-
-
-
-
-/* при нажатии будет такой же фиолетовой */
-
-/* input:not([type="checkbox"]):focus,
-select:focus {
-  outline: none;
-  background:
-    linear-gradient(white, white) padding-box,
-    var(--color) border-box;
-} */
-
-
-/* СНЕЖИНКИ */
+/* СНЕЖИНКИ УВЫ И АХ не понравились как сочетаются с формочкой((*/
 
 /* *, *::before, *::after {
   margin: 0;
