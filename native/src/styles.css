@@ -19,6 +19,10 @@ footer {
   min-height: 60px;
   bottom: 0;
   left: 0;
+
+  line-height: 1.5;
+  /* gap: 12px; */
+
   display: flex;
   flex-direction: column;
   color: gray;
@@ -31,6 +35,7 @@ footer {
   
   display: flex;
   flex-direction: column;
+  gap: 12px;
 
   justify-content: space-around;
   align-items: center;
@@ -63,15 +68,18 @@ a {
 
 header {
   display: flex;
+
   width: 50%;
   min-width: 400px;
-  /* justify-content: space-between; */
-  border-bottom: solid 1px gray;
-  /* align-items: center; */
-  /* gap: 16px 24px; */
-  
-  justify-content: center;
+
+  justify-content: space-between;
+  align-items: center;
   flex-wrap: wrap;
+
+  border-bottom: solid 1px gray;
+ 
+ 
+
 }
 
 .main{
@@ -92,12 +100,14 @@ header {
   height: fit-content;
   padding: 24px;
 }
-@media (max-width: 500px) {
+@media (max-width: 980px) {
   .main {
     width: 100%;
   }
   header {
-    width: 80%;
+    width: 70%;
+    justify-content: space-around;
+
   }
   footer {
     height: 250px;
@@ -159,7 +169,7 @@ button{
   font-size: var(--text-size);
 }
 
-.buttonenter {
+#exitid {
   background-color: var(--color);
 }
 
@@ -206,6 +216,18 @@ h1{
   color: red;
   font-size: 14px;
   margin: 0px;
+  animation: show-mes 200ms ease-out;
+}
+
+@keyframes show-mes {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .error-message:empty {
@@ -267,7 +289,8 @@ body.contrast,
   color: #000;
 }
 
-.contrast button {
+.contrast button, 
+.contrast #exitid {
   background: #000;
   color: #fff;
   border: 2px solid #000;
