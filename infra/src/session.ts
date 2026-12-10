@@ -1,5 +1,8 @@
 const savedEmail = localStorage.getItem("email");
-if (savedEmail) {
-    document.querySelector('[name="email"]').value = savedEmail;
-    document.querySelector('[name="session"]').checked = true;
+const email = document.querySelector<HTMLInputElement>('[name="email"]');
+const session = document.querySelector<HTMLInputElement>('[name="session"]');
+
+if (savedEmail && email && session) {
+    email.value = savedEmail;
+    session.checked = true;
 }

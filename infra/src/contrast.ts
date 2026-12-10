@@ -1,3 +1,7 @@
-const toggleContrast = enabled => {
-    document.body.classList.toggle("contrast", enabled);
+const checkbox = document.querySelector<HTMLInputElement>("#contrast-toggle");
+
+if (checkbox) {
+    checkbox.onchange = () => {
+        document.body.classList.toggle("contrast", checkbox.checked);
+    };
 }

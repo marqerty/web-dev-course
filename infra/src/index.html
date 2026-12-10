@@ -8,7 +8,6 @@
         </title>
         <link rel="stylesheet" href="./styles.css" />
         <link rel="icon" href="./images/cat.svg" type="image/svg" sizes="32x32">
-        <script src="./button-click.js"></script>
     </head>
 
     <body>
@@ -20,7 +19,7 @@
                 <a href = "/" class="header-links">FAQ</a>
             </nav>
             <label class="width-control">
-                <input type="checkbox" onchange="toggleContrast(this.checked)">
+                <input type="checkbox" id="contrast-toggle">
                 Изменить контрастность
                 </input>
             </label>
@@ -28,14 +27,14 @@
         </header>
 
         <main class="main">
-            <form class="card outline" onsubmit="checkForm(event)">
+            <form class="card outline">
                 <h1>Welcome</h1>
                 <p class="signin">Don't you have an account? <a href="/link">Sign up <img src="./images/arrow.svg" height="10" alt="arrow"></a></p>
                 
 
                 <div class="together">
-                    <button type="button" onclick="GoogleClick()" >Sign in with Google</button>
-                    <button type="button" onclick="HSEClick()">Sign in with HSE</button>
+                    <button type="button" id="google-sign-in">Sign in with Google</button>
+                    <button type="button" id="hse-sign-in">Sign in with HSE</button>
                 </div>
                 <div class="together">
                     <input type="text" placeholder="First Name"/>
@@ -99,8 +98,9 @@
         </div>
         </footer>
 
-        <script src="./input-color.js"></script>
-        <script src="./session.js"></script>
-        <script src="./contrast.js"></script>
+        <script type="module" src="./button-click.ts"></script>
+        <script type="module" src="./feild-highlight.ts"></script>
+        <script type="module" src="./session.ts"></script>
+        <script type="module" src="./contrast.ts"></script>
     </body>
 </html>

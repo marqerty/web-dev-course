@@ -1,5 +1,5 @@
 document
-    .querySelectorAll('input:not([type="checkbox"]), select')
+    .querySelectorAll<HTMLElement>('input:not([type="checkbox"]), select')
     .forEach((el) => {
     el.addEventListener("mousemove", (e) => {
         const r = el.getBoundingClientRect();

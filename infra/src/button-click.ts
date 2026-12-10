@@ -1,28 +1,30 @@
-function checkForm(event) {
-    const email = document.querySelector('[name="email"]').value;
-    const password = document.querySelector('[name="password"]').value;
+function checkForm(event: Event) {
+    const email = document.querySelector<HTMLInputElement>('[name="email"]');
+    const password = document.querySelector<HTMLInputElement>('[name="password"]');
+    const session = document.querySelector<HTMLInputElement>('[name="session"]');
     const message = document.querySelector('[name="password-error-message"]');
-    
-    const testEmail = "ivan@example.lala";
-    const testPassword = "12345ivan";
+
+    if (!email || !password || !session || !message) {
+        event.preventDefault();
+        return;
+    }
+
     message.textContent = "";
 
-    if (password.length < 8){
+    if (password.value.length < 8) {
         event.preventDefault();
         message.textContent = "Пароль должен содержать минимум 8 символов";
         return;
     }
-    
-    if (email !== testEmail || password !== testPassword) {
+
+    if (email.value !== "ivan@example.lala" || password.value !== "12345ivan") {
         event.preventDefault();
         message.textContent = "Неверный email или пароль";
         return;
     }
-    
-    const remember = document.querySelector('[name="session"]').checked;
 
-    if (remember) {
-        localStorage.setItem("email", email);
+    if (session.checked) {
+        localStorage.setItem("email", email.value);
     } else {
         localStorage.removeItem("email");
     }
@@ -34,7 +36,12 @@ function HSEClick() {
     alert("ура вы вошли с аккаунтом HSE!");
     console.log("HSE click");
 }
+
 function GoogleClick() {
     alert("ура вы вошли с аккаунтом Google!");
     console.log("google click");
 }
+
+document.querySelector("form")?.addEventListener("submit", checkForm);
+document.querySelector("#hse-sign-in")?.addEventListener("click", HSEClick);
+document.querySelector("#google-sign-in")?.addEventListener("click", GoogleClick);
