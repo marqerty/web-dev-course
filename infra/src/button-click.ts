@@ -1,21 +1,40 @@
-function onButtonContinue() {
+function checkForm(event) {
+    const email = document.querySelector('[name="email"]').value;
+    const password = document.querySelector('[name="password"]').value;
+    const message = document.querySelector('[name="password-error-message"]');
+    
+    const testEmail = "ivan@example.lala";
+    const testPassword = "12345ivan";
+    message.textContent = "";
 
-    console.log("click");
-    event.currentTarget!.style.backgroundColor = getRandomcolor();
-  //  document.querySelector("#exitid").style.backgroundColor = getRandomcolor();
+    if (password.length < 8){
+        event.preventDefault();
+        message.textContent = "Пароль должен содержать минимум 8 символов";
+        return;
+    }
+    
+    if (email !== testEmail || password !== testPassword) {
+        event.preventDefault();
+        message.textContent = "Неверный email или пароль";
+        return;
+    }
+    
+    const remember = document.querySelector('[name="session"]').checked;
+
+    if (remember) {
+        localStorage.setItem("email", email);
+    } else {
+        localStorage.removeItem("email");
+    }
+
+    alert("Поздравляю, вы вошли в аккаунт!");
 }
-//eslint-disable-next-line @typescript-eslint/no-unused-vars, no-unused-vars
-function onmainClick() {
-    console.log("main click");
-}
-function VKClick() {
-    console.log("vk click");
+
+function HSEClick() {
+    alert("ура вы вошли с аккаунтом HSE!");
+    console.log("HSE click");
 }
 function GoogleClick() {
+    alert("ура вы вошли с аккаунтом Google!");
     console.log("google click");
-} 
-
-const getRandomcolor = ():string => {
-    const colors = ['red', "green", "blue", "yellow", "orange", "purple"];
-    return colors[Math.floor(Math.random() * colors.length)]!;
 }

@@ -1,6 +1,7 @@
 :root {
   --text-size: 17px;
   --color: #320bcd;
+  --light-color: #320bcd8c;
 }
 
 body {
@@ -18,6 +19,10 @@ footer {
   min-height: 60px;
   bottom: 0;
   left: 0;
+
+  line-height: 1.5;
+ 
+
   display: flex;
   flex-direction: column;
   color: gray;
@@ -30,6 +35,7 @@ footer {
   
   display: flex;
   flex-direction: column;
+  gap: 12px;
 
   justify-content: space-around;
   align-items: center;
@@ -62,12 +68,18 @@ a {
 
 header {
   display: flex;
+
   width: 50%;
   min-width: 400px;
-  /* max-width: 600px; */
+
   justify-content: space-between;
-  border-bottom: solid 1px gray;
   align-items: center;
+  flex-wrap: wrap;
+
+  border-bottom: solid 1px gray;
+ 
+ 
+
 }
 
 .main{
@@ -88,12 +100,14 @@ header {
   height: fit-content;
   padding: 24px;
 }
-@media (max-width: 500px) {
+@media (max-width: 980px) {
   .main {
     width: 100%;
   }
   header {
-    width: 80%;
+    width: 70%;
+    justify-content: space-around;
+
   }
   footer {
     height: 250px;
@@ -111,28 +125,14 @@ select {
   padding-right: 12px;
 }
 
-.together select {
-  width: 100%;
-}
 .together {
   display: flex;
   gap: 10px;
 }
 
-.birthday .together {
-  margin-top: 10px;
-}
-
 .outline{
-  /* border: solid  1px #4800ff; */
   border: none;
   border-radius: 8px;
-}
-
-.cardheader{
-    padding: 0 px;
-    margin: 8px;
-    color: black
 }
 
 input:not([type="checkbox"]) {
@@ -144,16 +144,8 @@ input:not([type="checkbox"]) {
   padding-left: 12px;
 }
 
-button {
-  background-color: var(--color);
-  color: white;
-  border: none;
-  border-radius: 12px;
-  height: 55px;
-}
-
-.buttonenter {
-  background-color: var(--color);
+button{
+  background-color: var(--light-color);
   color: white;
   width: 100%;
   height: 42px;
@@ -163,8 +155,8 @@ button {
   font-size: var(--text-size);
 }
 
-label a {
-  color: var(--color);
+#exitid {
+  background-color: var(--color);
 }
 
 label {
@@ -187,7 +179,13 @@ h1{
   padding-bottom: 10px;
 }
 
+/* В шапке чекбокс */
 
+.width-control {
+  width: auto;
+  padding-bottom: 0;
+  font-size: var(--text-size)
+}
 
 .signin{
   align-self: center;
@@ -195,6 +193,27 @@ h1{
   font-size: 20px;
 }
 
+.error-message {
+  color: red;
+  font-size: 14px;
+  margin: 0px;
+  animation: show-mes 200ms ease-out;
+}
+
+@keyframes show-mes {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.error-message:empty {
+  display: none;
+}
 
 /* подсветка */
 @property --r {
@@ -222,18 +241,48 @@ select:hover {
   --r: 100px;
 }
 
-/* при нажатии будет такой же фиолетовой */
+/* Изменение контрастности */
 
-/* input:not([type="checkbox"]):focus,
-select:focus {
-  outline: none;
-  background:
-    linear-gradient(white, white) padding-box,
-    var(--color) border-box;
-} */
+/* Весь текст станет черным, серый не так видно */
+body.contrast,
+.contrast .navheader,
+.contrast .footer-content {
+/* .contrast .cardheader { */ 
+  color: #000;
+}
 
+.contrast footer {
+  background: #fff;
+}
 
-/* СНЕЖИНКИ */
+.contrast header {
+  border-bottom: 2px solid #000;
+}
+
+.contrast input:not([type="checkbox"]),
+.contrast select {
+  background: #fff;
+  color: #000;
+  border: 2px solid #000;
+}
+
+.contrast input::placeholder {
+  color: #000;
+}
+
+.contrast button, 
+.contrast #exitid {
+  background: #000;
+  color: #fff;
+  border: 2px solid #000;
+}
+
+.contrast a {
+  color: #000;
+  text-decoration: underline;
+}
+
+/* СНЕЖИНКИ УВЫ И АХ не понравились как сочетаются с формочкой((*/
 
 /* *, *::before, *::after {
   margin: 0;
