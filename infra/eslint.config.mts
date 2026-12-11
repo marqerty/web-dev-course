@@ -10,8 +10,7 @@ export default defineConfig([
   {
     rules: {
       "no-unused-vars": "error",
-      "no-undefined": "error",
-      "quotes": ["error", "double"]
+      "no-undefined": "error"
     }
   }
 ]);

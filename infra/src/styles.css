@@ -21,18 +21,16 @@ footer {
   left: 0;
 
   line-height: 1.5;
- 
 
   display: flex;
   flex-direction: column;
   color: gray;
   background-color: rgba(128, 128, 128, 0.089);
 }
-  
+
 .footer-content {
-  
   min-height: 60px;
-  
+
   display: flex;
   flex-direction: column;
   gap: 12px;
@@ -40,9 +38,7 @@ footer {
   justify-content: space-around;
   align-items: center;
   color: gray;
-  
 }
-
 
 .navheader {
   display: flex;
@@ -58,12 +54,12 @@ footer {
 }
 
 .header-links:hover {
-  color: var(--color)
+  color: var(--color);
 }
 
 a {
   text-decoration: none;
-  color: var(--color)
+  color: var(--color);
 }
 
 header {
@@ -77,12 +73,9 @@ header {
   flex-wrap: wrap;
 
   border-bottom: solid 1px gray;
- 
- 
-
 }
 
-.main{
+.main {
   min-height: 100vh;
   width: 60%;
   display: flex;
@@ -107,7 +100,6 @@ header {
   header {
     width: 70%;
     justify-content: space-around;
-
   }
   footer {
     height: 250px;
@@ -130,7 +122,7 @@ select {
   gap: 10px;
 }
 
-.outline{
+.outline {
   border: none;
   border-radius: 8px;
 }
@@ -144,7 +136,7 @@ input:not([type="checkbox"]) {
   padding-left: 12px;
 }
 
-button{
+button {
   background-color: var(--light-color);
   color: white;
   width: 100%;
@@ -173,7 +165,7 @@ p {
   margin: 25px;
 }
 
-h1{
+h1 {
   margin: 0;
   align-self: center;
   padding-bottom: 10px;
@@ -184,10 +176,10 @@ h1{
 .width-control {
   width: auto;
   padding-bottom: 0;
-  font-size: var(--text-size)
+  font-size: var(--text-size);
 }
 
-.signin{
+.signin {
   align-self: center;
   margin: 0;
   font-size: 20px;
@@ -230,7 +222,12 @@ select {
   border: 2px solid transparent;
   background:
     linear-gradient(white, white) padding-box,
-    radial-gradient(var(--r) circle at var(--x) var(--y), var(--color), transparent 80%) border-box,
+    radial-gradient(
+        var(--r) circle at var(--x) var(--y),
+        var(--color),
+        transparent 80%
+      )
+      border-box,
     #efefef border-box;
   background-origin: border-box;
   transition: --r 0.3s ease;
@@ -247,7 +244,7 @@ select:hover {
 body.contrast,
 .contrast .navheader,
 .contrast .footer-content {
-/* .contrast .cardheader { */ 
+  /* .contrast .cardheader { */
   color: #000;
 }
 
@@ -270,7 +267,7 @@ body.contrast,
   color: #000;
 }
 
-.contrast button, 
+.contrast button,
 .contrast #exitid {
   background: #000;
   color: #fff;

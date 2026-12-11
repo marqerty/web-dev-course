@@ -1,106 +1,109 @@
-
-
 <html>
-    <head>
-        <meta charset="UTF-8">
-        <title>
-            Форма авторизации
-        </title>
-        <link rel="stylesheet" href="./styles.css" />
-        <link rel="icon" href="./images/cat.svg" type="image/svg" sizes="32x32">
-    </head>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Форма авторизации</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="icon" href="./images/cat.svg" type="image/svg" sizes="32x32" />
+  </head>
 
-    <body>
-        <header>
-            <img src="./images/apple.svg" alt="Logo" width="30" height="30">
-            <nav class="navheader">
-                Sign in
-                <a href = "/" class="header-links">Sign up</a>
-                <a href = "/" class="header-links">FAQ</a>
-            </nav>
-            <label class="width-control">
-                <input type="checkbox" id="contrast-toggle">
-                Изменить контрастность
-                </input>
-            </label>
-            
-        </header>
+  <body>
+    <header>
+      <img src="./images/apple.svg" alt="Logo" width="30" height="30" />
+      <nav class="navheader">
+        Sign in
+        <a href="/" class="header-links">Sign up</a>
+        <a href="/" class="header-links">FAQ</a>
+      </nav>
+      <label class="width-control">
+        <input type="checkbox" id="contrast-toggle" />
+        Изменить контрастность
+      </label>
+    </header>
 
-        <main class="main">
-            <form class="card outline">
-                <h1>Welcome</h1>
-                <p class="signin">Don't you have an account? <a href="/link">Sign up <img src="./images/arrow.svg" height="10" alt="arrow"></a></p>
-                
+    <main class="main">
+      <form class="card outline">
+        <h1>Welcome</h1>
+        <p class="signin">
+          Don't you have an account?
+          <a href="/link"
+            >Sign up <img src="./images/arrow.svg" height="10" alt="arrow"
+          /></a>
+        </p>
 
-                <div class="together">
-                    <button type="button" id="google-sign-in">Sign in with Google</button>
-                    <button type="button" id="hse-sign-in">Sign in with HSE</button>
-                </div>
-                <div class="together">
-                    <input type="text" placeholder="First Name"/>
-                    <input type="text" placeholder="Last Name"/>
-                </div>
-
-                <select name="country">
-                    <option selected disabled>Country</option>
-                    <option>United States</option>
-                    <option>Canada</option>
-                    <option>United Kingdom</option>
-                </select>
-
-
-                <input type="email" name="email" placeholder="name@example.com"/>
-                <input type="password" name="password" placeholder="Password"/>
-                <p name="password-error-message" class="error-message"></p>
-        
-
-                <label>
-                    <input type="checkbox" name="ads"/>
-                    <b>Announcement</b>
-                    <p class="announcement">Receive Apple emails and communications including 
-                        announcements, marketing, recommendations, and updates 
-                        about Apple products, services and software.
-                    </p>
-                </label>
-
-                <label>
-                    <input type="checkbox" name="ads"/>
-                    <b>Apps, Music, TV, and More</b>
-                    <p class="announcement">Receive Apple emails and communications including new 
-                        releases, exclusive content, special offers, and marketing 
-                        and recommendations for apps, music, movies, TV, books, podcasts, 
-                        Apple Pay, Apple Card and more.
-                    </p>
-                </label>
-                <label>
-                    <input type="checkbox" name="session"/>
-                    Save session
-                </label>
-                <div class="together">
-                    <button type = "submit" id="exitid" class="buttonenter">Sign in</button>
-                <img src="./images/cat-cat-dance.gif" alt="Cat dancing" width="60" height="60">
-                </div>
-            </form>
-
-        </main>
-        <footer>
-        <div class="footer-content">
-            More ways to shop: Find an Apple Store or other retailer near you. Or call 1-800-MY-APPLE.
-            <div>
-                Copyright © 2026 Apple Inc. All rights reserved.
-                <a href = "/">Sign in</a>
-                <a href = "/">FAQ</a>
-                <a href = "/">Sign in</a>
-                <a href = "/">FAQ</a>
-                <a href = "/">Sign in</a>
-                <a href = "/">FAQ</a>
-            </div>
+        <div class="together">
+          <button type="button" id="google-sign-in">Sign in with Google</button>
+          <button type="button" id="hse-sign-in">Sign in with HSE</button>
         </div>
-        </footer>
+        <div class="together">
+          <input type="text" placeholder="First Name" />
+          <input type="text" placeholder="Last Name" />
+        </div>
 
-        <script type="module" src="./button-click.ts"></script>
-        <script type="module" src="./feild-highlight.ts"></script>
-        <script type="module" src="./session.ts"></script>
-        <script type="module" src="./contrast.ts"></script>
-    </body>
+        <select name="country">
+          <option selected disabled>Country</option>
+          <option>United States</option>
+          <option>Canada</option>
+          <option>United Kingdom</option>
+        </select>
+
+        <input type="email" name="email" placeholder="name@example.com" />
+        <input type="password" name="password" placeholder="Password" />
+        <p name="password-error-message" class="error-message"></p>
+
+        <label>
+          <input type="checkbox" name="ads" />
+          <b>Announcement</b>
+          <p class="announcement">
+            Receive Apple emails and communications including announcements,
+            marketing, recommendations, and updates about Apple products,
+            services and software.
+          </p>
+        </label>
+
+        <label>
+          <input type="checkbox" name="ads" />
+          <b>Apps, Music, TV, and More</b>
+          <p class="announcement">
+            Receive Apple emails and communications including new releases,
+            exclusive content, special offers, and marketing and recommendations
+            for apps, music, movies, TV, books, podcasts, Apple Pay, Apple Card
+            and more.
+          </p>
+        </label>
+        <label>
+          <input type="checkbox" name="session" />
+          Save session
+        </label>
+        <div class="together">
+          <button type="submit" id="exitid" class="buttonenter">Sign in</button>
+          <img
+            src="./images/cat-cat-dance.gif"
+            alt="Cat dancing"
+            width="60"
+            height="60"
+          />
+        </div>
+      </form>
+    </main>
+    <footer>
+      <div class="footer-content">
+        More ways to shop: Find an Apple Store or other retailer near you. Or
+        call 1-800-MY-APPLE.
+        <div>
+          Copyright © 2026 Apple Inc. All rights reserved.
+          <a href="/">Sign in</a>
+          <a href="/">FAQ</a>
+          <a href="/">Sign in</a>
+          <a href="/">FAQ</a>
+          <a href="/">Sign in</a>
+          <a href="/">FAQ</a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="./button-click.ts"></script>
+    <script type="module" src="./feild-highlight.ts"></script>
+    <script type="module" src="./session.ts"></script>
+    <script type="module" src="./contrast.ts"></script>
+  </body>
 </html>
