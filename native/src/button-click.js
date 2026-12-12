@@ -1,4 +1,6 @@
 function checkForm(event) {
+    event.preventDefault();
+
     const email = document.querySelector('[name="email"]').value;
     const password = document.querySelector('[name="password"]').value;
     const message = document.querySelector('[name="password-error-message"]');
@@ -8,13 +10,11 @@ function checkForm(event) {
     message.textContent = "";
 
     if (password.length < 8){
-        event.preventDefault();
         message.textContent = "Пароль должен содержать минимум 8 символов";
         return;
     }
     
     if (email !== testEmail || password !== testPassword) {
-        event.preventDefault();
         message.textContent = "Неверный email или пароль";
         return;
     }

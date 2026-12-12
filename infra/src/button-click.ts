@@ -5,6 +5,8 @@ type Formochka = {
 };
 
 function checkForm(event: Event) {
+  event.preventDefault();
+
   const email = document.querySelector<HTMLInputElement>("[name='email']");
   const password =
     document.querySelector<HTMLInputElement>("[name='password']");
@@ -12,7 +14,6 @@ function checkForm(event: Event) {
   const message = document.querySelector("[name='password-error-message']");
 
   if (!email || !password || !session || !message) {
-    event.preventDefault();
     return;
   }
 
@@ -25,13 +26,11 @@ function checkForm(event: Event) {
   message.textContent = "";
 
   if (form.password.length < 8) {
-    event.preventDefault();
     message.textContent = "Пароль должен содержать минимум 8 символов";
     return;
   }
 
   if (form.email !== "ivan@example.lala" || form.password !== "12345ivan") {
-    event.preventDefault();
     message.textContent = "Неверный email или пароль";
     return;
   }

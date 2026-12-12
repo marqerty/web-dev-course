@@ -13,7 +13,7 @@
 
 для того чтобы открыть форму надо использовать
 
-```sh
+```
 cd infra
 yarn install
 yarn serve
@@ -23,10 +23,17 @@ yarn serve
 
 ## React
 
-```sh
+```
 cd framework/my-app
 yarn install
 yarn dev
 ```
 
 и открыть ссылку в браузере из консоли
+
+Для запуска должен быть Yarn и node.js 24
+
+# Чтобы не искать, проверить почту и пароль можно
+
+email ivan@example.lala
+пароль 12345ivan
