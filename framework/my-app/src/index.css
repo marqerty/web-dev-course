@@ -136,6 +136,7 @@ select {
 }
 
 input:not([type="checkbox"]) {
+  box-sizing: border-box;
   border-radius: 12px;
   border: solid 1px gray;
   width: 100%;
@@ -143,6 +144,7 @@ input:not([type="checkbox"]) {
   font-size: var(--text-size);
   padding-left: 12px;
 }
+
 
 button{
   background-color: var(--light-color);

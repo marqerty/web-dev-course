@@ -1,18 +1,24 @@
 import type * as React from 'react'
-import { TextInput } from './TextInput/Textinput'
+import { TextInput } from './Input/Input'
+import { Button } from './Button/Button'
+import { Checkbox } from './Checkbox/Checkbox'
+import { useAuthForm } from './useAuthForm'
+
 
 export const Authform: React.FC = () => {
+  const { error, handleSubmit, savedEmail } = useAuthForm()
+
   return (
-    <form className="card outline" onSubmit={(event) => event.preventDefault()}>
-      <TextInput name="firstName" type="text" label="First Name" placeholder="First Name" />
-      <TextInput name="lastName" type="text" label="Last Name" placeholder="Last Name" />
-      <TextInput name="email" type="email" label="Email" placeholder="name@example.com" />
+    <form className="card outline" onSubmit={handleSubmit}>
+      <div className="together">
+        <TextInput name="firstName" type="text" label="First Name" placeholder="First Name" />
+        <TextInput name="lastName" type="text" label="Last Name" placeholder="Last Name" />
+      </div>
+      <TextInput name="email" type="email" label="Email" placeholder="name@example.com" defaultValue={savedEmail} />
       <TextInput name="password" type="password" label="Password" placeholder="Password" />
-      <label>
-        <input type="checkbox" name="session" />
-        Save session
-      </label>
-      <button type="submit">Sign in</button>
+      <p className="error-message">{error}</p>
+      <Checkbox name="session" label="Save session" />
+      <Button type="submit" id="exitid" label="Sign in" />
     </form>
   )
 }

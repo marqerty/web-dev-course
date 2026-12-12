@@ -3,6 +3,7 @@ type TextInputProps = {
   type: 'text' | 'email' | 'password'
   label: string
   placeholder: string
+  defaultValue?: string
 }
 
 export function TextInput(props: TextInputProps) {
@@ -12,6 +13,7 @@ export function TextInput(props: TextInputProps) {
       type={props.type}
       aria-label={props.label}
       placeholder={props.placeholder}
+      defaultValue={props.defaultValue}
     />
   )
 }
