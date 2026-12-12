@@ -29,13 +29,5 @@ export function Checkbox(props: CheckboxProps) {
       )}
 
     </div>
-
-
-    // <label>
-    //   <input type="checkbox" name={props.name}
-    //   defaultChecked={props.defaultChecked} 
-    //   aria-describedby={props.description ? descriptionId : undefined}/>
-    //   {props.label}
-    // </label>
   )
 }
