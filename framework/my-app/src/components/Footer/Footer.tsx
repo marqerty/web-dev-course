@@ -6,10 +6,6 @@ export function Footer() {
         <div>
           Copyright © 2026 Apple Inc. All rights reserved.{' '}
           <a href="/">Sign in</a>{' '}
-          <a href="/">FAQ</a>{' '}
-          <a href="/">Sign in</a>{' '}
-          <a href="/">FAQ</a>{' '}
-          <a href="/">Sign in</a>{' '}
           <a href="/">FAQ</a>
         </div>
       </div>
