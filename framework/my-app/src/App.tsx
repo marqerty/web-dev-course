@@ -1,11 +1,8 @@
 import './App.css'
-
+import { Authform } from './components/Authform/Authform'
 
 export function App() {
 
-  return (
-    <>
-      <h1>jjfjf</h1>
-    </>
-  )
+  return <Authform />
+  
 }

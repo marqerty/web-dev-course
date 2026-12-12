@@ -1,111 +1,283 @@
 :root {
-  --text: #6b6375;
-  --text-h: #08060d;
-  --bg: #fff;
-  --border: #e5e4e7;
-  --code-bg: #f4f3ec;
-  --accent: #aa3bff;
-  --accent-bg: rgba(170, 59, 255, 0.1);
-  --accent-border: rgba(170, 59, 255, 0.5);
-  --social-bg: rgba(244, 243, 236, 0.5);
-  --shadow:
-    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
-
-  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --mono: ui-monospace, Consolas, monospace;
-
-  font: 18px/145% var(--sans);
-  letter-spacing: 0.18px;
-  color-scheme: light dark;
-  color: var(--text);
-  background: var(--bg);
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-
-  @media (max-width: 1024px) {
-    font-size: 16px;
-  }
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --text: #9ca3af;
-    --text-h: #f3f4f6;
-    --bg: #16171d;
-    --border: #2e303a;
-    --code-bg: #1f2028;
-    --accent: #c084fc;
-    --accent-bg: rgba(192, 132, 252, 0.15);
-    --accent-border: rgba(192, 132, 252, 0.5);
-    --social-bg: rgba(47, 48, 58, 0.5);
-    --shadow:
-      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
-  }
-
-  #social .button-icon {
-    filter: invert(1) brightness(2);
-  }
-}
-
-#root {
-  width: 1126px;
-  max-width: 100%;
-  margin: 0 auto;
-  text-align: center;
-  border-inline: 1px solid var(--border);
-  min-height: 100svh;
-  display: flex;
-  flex-direction: column;
-  box-sizing: border-box;
+  --text-size: 17px;
+  --color: #320bcd;
+  --light-color: #320bcd8c;
 }
 
 body {
-  margin: 0;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 400px;
 }
 
-h1,
-h2 {
-  font-family: var(--heading);
-  font-weight: 500;
-  color: var(--text-h);
+footer {
+  width: 100%;
+  height: 10%;
+  min-height: 60px;
+  bottom: 0;
+  left: 0;
+
+  line-height: 1.5;
+ 
+
+  display: flex;
+  flex-direction: column;
+  color: gray;
+  background-color: rgba(128, 128, 128, 0.089);
+}
+  
+.footer-content {
+  
+  min-height: 60px;
+  
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  justify-content: space-around;
+  align-items: center;
+  color: gray;
+  
 }
 
-h1 {
-  font-size: 56px;
-  letter-spacing: -1.68px;
-  margin: 32px 0;
-  @media (max-width: 1024px) {
-    font-size: 36px;
-    margin: 20px 0;
+
+.navheader {
+  display: flex;
+  justify-content: space-around;
+  width: 50%;
+  padding: 16px 0;
+  color: gray;
+  font-size: var(--text-size);
+}
+
+.header-links {
+  color: black;
+}
+
+.header-links:hover {
+  color: var(--color)
+}
+
+a {
+  text-decoration: none;
+  color: var(--color)
+}
+
+header {
+  display: flex;
+
+  width: 50%;
+  min-width: 400px;
+
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+
+  border-bottom: solid 1px gray;
+ 
+ 
+
+}
+
+.main{
+  min-height: 100vh;
+  width: 60%;
+  display: flex;
+  justify-content: center;
+  padding-bottom: 40px;
+}
+
+.card {
+  gap: 16px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  min-width: 400px;
+  max-width: 500px;
+  height: fit-content;
+  padding: 24px;
+}
+@media (max-width: 980px) {
+  .main {
+    width: 100%;
+  }
+  header {
+    width: 70%;
+    justify-content: space-around;
+
+  }
+  footer {
+    height: 250px;
+  }
+  .footer-content {
+    padding: 50px;
   }
 }
-h2 {
-  font-size: 24px;
-  line-height: 118%;
-  letter-spacing: -0.24px;
-  margin: 0 0 8px;
-  @media (max-width: 1024px) {
-    font-size: 20px;
-  }
+
+select {
+  height: 55px;
+  font-size: var(--text-size);
+  border-radius: 12px;
+  padding-left: 12px;
+  padding-right: 12px;
 }
+
+.together {
+  display: flex;
+  gap: 10px;
+}
+
+.outline{
+  border: none;
+  border-radius: 8px;
+}
+
+input:not([type="checkbox"]) {
+  border-radius: 12px;
+  border: solid 1px gray;
+  width: 100%;
+  height: 55px;
+  font-size: var(--text-size);
+  padding-left: 12px;
+}
+
+button{
+  background-color: var(--light-color);
+  color: white;
+  width: 100%;
+  height: 42px;
+  border-radius: 8px;
+  border: none;
+  align-self: center;
+  font-size: var(--text-size);
+}
+
+#exitid {
+  background-color: var(--color);
+}
+
+label {
+  width: 100%;
+  font-size: 20px;
+  padding-bottom: 10px;
+}
+
 p {
+  font-size: var(--text-size);
+}
+
+.announcement {
+  margin: 25px;
+}
+
+h1{
   margin: 0;
+  align-self: center;
+  padding-bottom: 10px;
 }
 
-code,
-.counter {
-  font-family: var(--mono);
-  display: inline-flex;
-  border-radius: 4px;
-  color: var(--text-h);
+/* В шапке чекбокс */
+
+.width-control {
+  width: auto;
+  padding-bottom: 0;
+  font-size: var(--text-size)
 }
 
-code {
-  font-size: 15px;
-  line-height: 135%;
-  padding: 4px 8px;
-  background: var(--code-bg);
+.signin{
+  align-self: center;
+  margin: 0;
+  font-size: 20px;
+}
+
+.error-message {
+  color: red;
+  font-size: 14px;
+  margin: 0px;
+  animation: show-mes 200ms ease-out;
+}
+
+@keyframes show-mes {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.error-message:empty {
+  display: none;
+}
+
+/* подсветка */
+@property --r {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
+input:not([type="checkbox"]),
+select {
+  --x: 0px;
+  --y: 0px;
+  --r: 0px;
+  border: 2px solid transparent;
+  background:
+    linear-gradient(white, white) padding-box,
+    radial-gradient(var(--r) circle at var(--x) var(--y), var(--color), transparent 80%) border-box,
+    #efefef border-box;
+  background-origin: border-box;
+  transition: --r 0.3s ease;
+}
+
+input:not([type="checkbox"]):hover,
+select:hover {
+  --r: 100px;
+}
+
+/* Изменение контрастности */
+
+/* Весь текст станет черным, серый не так видно */
+body.contrast,
+.contrast .navheader,
+.contrast .footer-content {
+/* .contrast .cardheader { */ 
+  color: #000;
+}
+
+.contrast footer {
+  background: #fff;
+}
+
+.contrast header {
+  border-bottom: 2px solid #000;
+}
+
+.contrast input:not([type="checkbox"]),
+.contrast select {
+  background: #fff;
+  color: #000;
+  border: 2px solid #000;
+}
+
+.contrast input::placeholder {
+  color: #000;
+}
+
+.contrast button, 
+.contrast #exitid {
+  background: #000;
+  color: #fff;
+  border: 2px solid #000;
+}
+
+.contrast a {
+  color: #000;
+  text-decoration: underline;
 }
