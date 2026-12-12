@@ -4,6 +4,13 @@
   --light-color: #320bcd8c;
 }
 
+#root {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
 body {
   background-color: white;
   display: flex;
@@ -77,9 +84,6 @@ header {
   flex-wrap: wrap;
 
   border-bottom: solid 1px gray;
- 
- 
-
 }
 
 .main{
@@ -100,6 +104,7 @@ header {
   height: fit-content;
   padding: 24px;
 }
+
 @media (max-width: 980px) {
   .main {
     width: 100%;
@@ -115,14 +120,6 @@ header {
   .footer-content {
     padding: 50px;
   }
-}
-
-select {
-  height: 55px;
-  font-size: var(--text-size);
-  border-radius: 12px;
-  padding-left: 12px;
-  padding-right: 12px;
 }
 
 .together {
@@ -189,7 +186,7 @@ h1{
   font-size: var(--text-size)
 }
 
-.signin{
+.signup-text {
   align-self: center;
   margin: 0;
   font-size: 20px;

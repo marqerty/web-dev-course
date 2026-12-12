@@ -77,9 +77,6 @@ header {
   flex-wrap: wrap;
 
   border-bottom: solid 1px gray;
- 
- 
-
 }
 
 .main{
@@ -115,14 +112,6 @@ header {
   .footer-content {
     padding: 50px;
   }
-}
-
-select {
-  height: 55px;
-  font-size: var(--text-size);
-  border-radius: 12px;
-  padding-left: 12px;
-  padding-right: 12px;
 }
 
 .together {

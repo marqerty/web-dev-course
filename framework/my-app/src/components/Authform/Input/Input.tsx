@@ -1,3 +1,5 @@
+import { highlightField } from '../fieldHighlight'
+
 type TextInputProps = {
   name: string
   type: 'text' | 'email' | 'password'
@@ -14,6 +16,7 @@ export function TextInput(props: TextInputProps) {
       aria-label={props.label}
       placeholder={props.placeholder}
       defaultValue={props.defaultValue}
+      onMouseMove={highlightField}
     />
   )
 }
